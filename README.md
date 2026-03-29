@@ -45,6 +45,13 @@ The model compares actual grades with predicted grades and visualizes them using
 
 ---
 
+## 📸 Output
+
+![Model Output](output.png)
+![Model Output](output2.png)
+
+---
+
 ## 🎯 Purpose
 
 This project was developed to practice:
